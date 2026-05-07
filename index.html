@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Furniture Transport Tasmania | Hobart Removalists | Chris Watkins Transport</title>
+<meta name="description" content="Hobart's trusted furniture transport specialists since 2005. Family-owned removalists serving all of Tasmania and interstate. Fully insured. Get a free quote today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brown-dark:   #2C1A0E;
+  --brown-mid:    #5C3A1E;
+  --brown-warm:   #8B6040;
+  --tan-mid:      #C4A882;
+  --tan-light:    #E8DECE;
+  --cream:        #F7F3ED;
+  --green-dark:   #2D4A24;
+  --green-mid:    #4A7038;
+  --green-muted:  #7A9E70;
+  --sage-light:   #C8DCC0;
+  --sage-pale:    #EDF3EA;
+  --white:        #FFFFFF;
+  --text-dark:    #1A1208;
+  --text-mid:     #4A3828;
+  --text-light:   #7A6A5A;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--text-dark);background:var(--white);line-height:1.6;}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;}
+
+/* ── NAV ── */
+nav{
+  background:var(--white);border-bottom:1px solid var(--tan-light);
+  padding:0 48px;display:flex;align-items:center;justify-content:space-between;
+  height:72px;position:sticky;top:0;z-index:100;
+  box-shadow:0 1px 10px rgba(44,26,14,.08);
+}
+.nav-logo img{height:46px;width:auto;display:block;}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-links a{
+  text-decoration:none;color:var(--text-mid);font-size:.82rem;font-weight:500;
+  letter-spacing:.05em;text-transform:uppercase;transition:color .2s;
+}
+.nav-links a:hover{color:var(--green-dark);}
+.nav-phone{color:var(--brown-mid)!important;font-weight:600!important;font-size:.9rem!important;letter-spacing:0!important;}
+.nav-cta{
+  background:var(--green-dark);color:var(--white)!important;
+  padding:9px 20px;border-radius:4px;transition:background .2s!important;
+}
+.nav-cta:hover{background:var(--green-mid)!important;}
+
+/* ── HERO ── */
+.hero{
+  background:var(--brown-dark);min-height:calc(100vh - 72px);
+  display:flex;align-items:center;position:relative;overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:url('https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/9-619ffc07-455w.jpg') center/cover no-repeat;
+  opacity:.1;z-index:0;
+}
+.hero-overlay{
+  position:absolute;inset:0;z-index:0;
+  background:rgba(44,26,14,.92);
+}
+.hero-inner{
+  position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;
+  padding:64px 48px;display:grid;grid-template-columns:1fr 420px;gap:64px;align-items:center;
+}
+.hero-tagline{
+  display:inline-block;background:var(--green-mid);color:var(--white);
+  font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  padding:5px 14px;border-radius:2px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(2.6rem,4.5vw,4rem);color:var(--white);line-height:1.08;
+  margin-bottom:18px;font-weight:700;
+}
+.hero h1 span{color:var(--tan-mid);}
+.hero-sub{
+  color:var(--tan-light);font-size:1.05rem;line-height:1.75;
+  max-width:500px;margin-bottom:32px;font-weight:300;
+}
+.hero-trust{display:flex;flex-direction:column;gap:10px;}
+.hero-trust-item{display:flex;align-items:center;gap:10px;color:var(--tan-light);font-size:.875rem;}
+.hero-trust-item svg{color:var(--green-muted);flex-shrink:0;}
+.stars{color:#F0C040;letter-spacing:1px;}
+
+/* ── HERO FORM CARD ── */
+.hero-form{
+  background:var(--white);border-radius:8px;padding:32px 28px;
+  box-shadow:0 20px 60px rgba(0,0,0,.28);
+}
+.hero-form h3{font-size:1.4rem;color:var(--brown-dark);margin-bottom:4px;}
+.hero-form .form-sub{color:var(--text-light);font-size:.82rem;margin-bottom:22px;}
+.fg{margin-bottom:14px;}
+.fg label{
+  display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--text-mid);margin-bottom:5px;
+}
+.fg input,.fg select,.fg textarea{
+  width:100%;padding:11px 13px;border:1.5px solid var(--tan-light);border-radius:4px;
+  font-family:'Inter',sans-serif;font-size:.875rem;color:var(--text-dark);
+  background:var(--cream);transition:border-color .2s,box-shadow .2s;outline:none;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--green-mid);box-shadow:0 0 0 3px rgba(74,112,56,.1);background:var(--white);
+}
+.fg textarea{height:72px;resize:none;}
+.btn{
+  width:100%;background:var(--green-dark);color:var(--white);border:none;
+  padding:14px;font-family:'Inter',sans-serif;font-size:.95rem;font-weight:600;
+  letter-spacing:.03em;border-radius:4px;cursor:pointer;transition:background .2s;margin-top:6px;
+}
+.btn:hover{background:var(--green-mid);}
+.form-note{font-size:.72rem;color:var(--text-light);text-align:center;margin-top:9px;}
+
+/* ── TRUST STRIP ── */
+.trust-strip{background:var(--brown-mid);padding:18px 48px;}
+.trust-inner{
+  max-width:1240px;margin:0 auto;display:flex;
+  justify-content:center;gap:48px;flex-wrap:wrap;align-items:center;
+}
+.ti{display:flex;align-items:center;gap:10px;color:var(--tan-light);}
+.ti-icon{
+  width:34px;height:34px;background:rgba(255,255,255,.1);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.ti-text strong{display:block;font-size:.9rem;font-weight:600;color:var(--white);}
+.ti-text span{font-size:.72rem;color:var(--tan-mid);}
+
+/* ── GENERIC SECTION ── */
+.section{padding:88px 48px;}
+.inner{max-width:1240px;margin:0 auto;}
+.label{
+  display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--green-mid);margin-bottom:10px;
+}
+.heading{font-size:clamp(1.9rem,3vw,2.8rem);color:var(--brown-dark);line-height:1.15;margin-bottom:14px;}
+.sub{font-size:1rem;color:var(--text-light);line-height:1.75;max-width:560px;}
+.centered{text-align:center;}.centered .sub{margin:0 auto;}
+
+/* ── SERVICES ── */
+.services{background:var(--cream);}
+.services-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px;
+}
+.scard{
+  background:var(--white);border-radius:8px;overflow:hidden;
+  box-shadow:0 2px 12px rgba(44,26,14,.07);transition:transform .2s,box-shadow .2s;
+}
+.scard:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(44,26,14,.12);}
+.scard img{width:100%;height:175px;object-fit:cover;display:block;}
+.scard-placeholder{
+  width:100%;height:175px;
+  background:var(--tan-light);
+  display:flex;align-items:center;justify-content:center;
+}
+.scard-body{padding:22px;}
+.scard-icon{
+  width:38px;height:38px;background:var(--sage-pale);border-radius:8px;
+  display:flex;align-items:center;justify-content:center;margin-bottom:12px;
+}
+.scard h3{font-size:1.05rem;color:var(--brown-dark);margin-bottom:7px;}
+.scard p{font-size:.85rem;color:var(--text-light);line-height:1.65;}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-imgs{position:relative;}
+.about-main{width:100%;border-radius:8px;display:block;object-fit:cover;aspect-ratio:4/3;}
+.about-badge{
+  position:absolute;bottom:-22px;right:-22px;
+  background:var(--green-dark);color:var(--white);
+  padding:18px 22px;border-radius:8px;text-align:center;
+}
+.about-badge strong{
+  display:block;font-size:2.4rem;font-family:'Playfair Display',serif;line-height:1;
+}
+.about-badge span{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sage-light);}
+.about-content h2{margin-bottom:18px;}
+.about-content p{font-size:.975rem;color:var(--text-mid);line-height:1.8;margin-bottom:18px;}
+.checklist{list-style:none;margin-top:20px;}
+.checklist li{
+  display:flex;align-items:flex-start;gap:11px;margin-bottom:11px;
+  font-size:.92rem;color:var(--text-mid);
+}
+.check{flex-shrink:0;margin-top:2px;}
+
+/* ── PROCESS ── */
+.process{background:var(--sage-pale);}
+.steps{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:40px;
+  margin-top:50px;position:relative;
+}
+.steps::before{
+  content:'';position:absolute;top:35px;
+  left:calc(16.66% + 20px);right:calc(16.66% + 20px);
+  height:2px;background:var(--sage-light);
+}
+.step{text-align:center;position:relative;}
+.step-num{
+  width:70px;height:70px;border-radius:50%;background:var(--green-dark);
+  color:var(--white);font-size:1.4rem;font-family:'Playfair Display',serif;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 18px;position:relative;z-index:1;
+}
+.step h3{font-size:1.05rem;color:var(--brown-dark);margin-bottom:9px;}
+.step p{font-size:.875rem;color:var(--text-light);line-height:1.65;}
+
+/* ── TESTIMONIALS ── */
+.testimonials{background:var(--brown-dark);padding:88px 48px;}
+.testimonials .label{color:var(--sage-light);}
+.testimonials .heading{color:var(--white);}
+.testimonials .sub{color:var(--tan-light);}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;}
+.tcard{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:8px;padding:26px;
+}
+.tstars{color:#F0C040;font-size:.95rem;margin-bottom:12px;letter-spacing:2px;}
+.ttext{
+  font-size:.925rem;color:var(--tan-light);line-height:1.75;
+  margin-bottom:18px;font-style:italic;
+}
+.tauthor{display:flex;align-items:center;gap:11px;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--brown-mid);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:.95rem;color:var(--tan-mid);
+  font-weight:600;flex-shrink:0;
+}
+.aname{font-weight:600;color:var(--white);font-size:.875rem;}
+.ameta{font-size:.72rem;color:var(--tan-mid);}
+.gbadge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.08);padding:8px 16px;border-radius:20px;
+  margin-top:36px;color:var(--white);font-size:.85rem;text-decoration:none;
+}
+.gbadge:hover{background:rgba(255,255,255,.12);}
+
+/* ── AREAS ── */
+.areas-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;
+  align-items:center;margin-top:50px;
+}
+.areas-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.areas-list li{
+  display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--text-mid);
+  padding:11px 14px;background:var(--cream);border-radius:6px;
+  border-left:3px solid var(--green-mid);
+}
+.areas-img{width:100%;border-radius:8px;object-fit:cover;aspect-ratio:1;display:block;}
+
+/* ── CTA / BOTTOM FORM ── */
+.cta{
+  background:var(--brown-dark);
+  padding:96px 48px;
+}
+.cta-inner{max-width:800px;margin:0 auto;text-align:center;}
+.cta .label{color:var(--sage-light);}
+.cta .heading{color:var(--white);margin-bottom:12px;}
+.cta .sub{color:var(--tan-light);margin:0 auto 46px;}
+.big-form{
+  background:var(--white);border-radius:10px;padding:46px;
+  box-shadow:0 24px 80px rgba(0,0,0,.28);text-align:left;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.big-form .fg input,.big-form .fg select,.big-form .fg textarea{background:var(--cream);}
+.big-form .fg textarea{height:110px!important;}
+.cbgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:5px;}
+.cb{
+  display:flex;align-items:center;gap:8px;font-size:.85rem;
+  color:var(--text-mid);cursor:pointer;
+}
+.cb input[type=checkbox]{width:auto!important;cursor:pointer;accent-color:var(--green-mid);}
+.big-form .btn{font-size:1rem;padding:16px;}
+
+/* ── FOOTER ── */
+footer{background:var(--brown-dark);border-top:1px solid rgba(255,255,255,.05);padding:58px 48px 36px;}
+.foot-inner{max-width:1240px;margin:0 auto;}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px;}
+.foot-logo img{height:48px;width:auto;display:block;margin-bottom:14px;}
+.foot-tag{font-size:.85rem;color:var(--tan-mid);line-height:1.65;margin-bottom:18px;}
+.foot-contact{
+  display:flex;align-items:center;gap:8px;
+  color:var(--tan-light);font-size:.85rem;margin-bottom:8px;text-decoration:none;
+}
+.foot-contact:hover{color:var(--white);}
+.foot-col h4{
+  font-family:'Inter',sans-serif;font-size:.7rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--tan-mid);margin-bottom:14px;
+}
+.foot-col ul{list-style:none;}
+.foot-col ul li{margin-bottom:8px;}
+.foot-col ul li a{color:var(--tan-light);text-decoration:none;font-size:.85rem;transition:color .2s;}
+.foot-col ul li a:hover{color:var(--white);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.07);padding-top:22px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.foot-bottom p,.foot-bottom a{font-size:.78rem;color:var(--text-light);}
+.foot-bottom a:hover{color:var(--tan-mid);}
+.foot-bottom a{text-decoration:none;}
+
+/* ── HAMBURGER ── */
+.nav-toggle{
+  display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;
+}
+.nav-toggle span{
+  display:block;width:24px;height:2px;background:var(--text-mid);border-radius:2px;transition:all .25s;
+}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ── MOBILE ── */
+@media(max-width:900px){
+  nav{padding:0 20px;}
+  .nav-toggle{display:flex;}
+  .nav-links{
+    display:none;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;
+    background:var(--white);border-bottom:1px solid var(--tan-light);
+    box-shadow:0 8px 20px rgba(44,26,14,.1);padding:12px 0;z-index:200;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{
+    display:block;padding:12px 24px;font-size:.9rem;
+    border-bottom:1px solid var(--tan-light);letter-spacing:0;
+  }
+  .nav-links li:last-child a{border-bottom:none;}
+  .nav-cta{
+    margin:10px 20px 6px;border-radius:4px;text-align:center;
+  }
+  .nav-phone{padding:12px 24px!important;}
+}
+
+@media(max-width:900px){
+  .hero-inner{
+    grid-template-columns:1fr;padding:48px 20px;gap:40px;
+  }
+  .hero h1{font-size:2.4rem;}
+  .hero-sub{font-size:.95rem;}
+  .hero-form{padding:24px 20px;}
+}
+
+@media(max-width:900px){
+  .section{padding:64px 20px;}
+  .trust-strip{padding:18px 20px;}
+  .trust-inner{gap:24px;}
+
+  .services-grid{grid-template-columns:1fr 1fr;gap:16px;}
+
+  .about-grid{grid-template-columns:1fr;gap:48px;}
+  .about-badge{bottom:-16px;right:16px;}
+  .about-imgs{margin-bottom:24px;}
+
+  .steps{grid-template-columns:1fr;gap:32px;}
+  .steps::before{display:none;}
+
+  .tgrid{grid-template-columns:1fr;gap:16px;}
+
+  .areas-grid{grid-template-columns:1fr;gap:40px;}
+  .areas-img{aspect-ratio:16/9;}
+
+  .cta{padding:64px 20px;}
+  .big-form{padding:28px 20px;}
+  .form-row{grid-template-columns:1fr;}
+  .cbgrid{grid-template-columns:1fr;}
+
+  footer{padding:48px 20px 28px;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:32px;}
+  .foot-bottom{flex-direction:column;gap:8px;text-align:center;}
+}
+
+@media(max-width:540px){
+  .services-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:28px;}
+  .hero h1{font-size:2rem;}
+  .areas-list{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="https://lirp.cdn-website.com/cabfd230/import/base/dms3rep/multi/opt/1430453817659-339w.png" alt="Chris Watkins Furniture Transport">
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/about">About</a></li>
+    <li><a href="/services">Services</a></li>
+    <li><a href="/tasmania">Tasmania</a></li>
+    <li><a href="/tips">Moving Tips</a></li>
+    <li><a href="/contact">Contact</a></li>
+    <li><a href="tel:0363431466" class="nav-phone">(03) 6343 1466</a></li>
+    <li><a href="#quote" class="nav-cta">Get a Quote</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="hero-tagline">Hobart-based &middot; Family-owned &middot; Since 2005</span>
+      <h1>Tasmania's Trusted<br><span>Furniture Transport</span><br>Team</h1>
+      <p class="hero-sub">We move your home, office, or single piece like it's our own — carefully, on time, and without the stress. Local knowledge. Real care. No surprises.</p>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+          <span><span class="stars">★★★★★</span>&ensp;4.8 on Google &mdash; 33 verified reviews</span>
+        </div>
+        <div class="hero-trust-item">
+          <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <span>Fully insured — residential and commercial</span>
+        </div>
+        <div class="hero-trust-item">
+          <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>All of Tasmania — interstate and overseas</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO FORM -->
+    <div class="hero-form">
+      <h3>Get a Free Quote</h3>
+      <p class="form-sub">Quick response — usually within a few hours on business days</p>
+      <form action="/quote" method="post">
+        <div class="fg">
+          <label for="h-name">Your Name</label>
+          <input type="text" id="h-name" name="name" placeholder="e.g. Sarah Thompson" required>
+        </div>
+        <div class="fg">
+          <label for="h-phone">Phone Number</label>
+          <input type="tel" id="h-phone" name="phone" placeholder="e.g. 0412 345 678" required>
+        </div>
+        <div class="fg">
+          <label for="h-type">Type of Job</label>
+          <select id="h-type" name="type" required>
+            <option value="" disabled selected>Select a service&hellip;</option>
+            <option>House / Unit Move</option>
+            <option>Office or Commercial Relocation</option>
+            <option>Single Items or Furniture Pieces</option>
+            <option>Interstate Move</option>
+            <option>Overseas Move</option>
+            <option>Storage</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="h-details">Anything else we should know?</label>
+          <textarea id="h-details" name="details" placeholder="e.g. 3-bedroom house, moving Hobart to Melbourne in June&hellip;"></textarea>
+        </div>
+        <button type="submit" class="btn">Request My Free Quote &rarr;</button>
+      </form>
+      <p class="form-note">No spam. We'll call or email to discuss your move.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="ti">
+      <div class="ti-icon">
+        <svg width="15" height="15" fill="none" stroke="white" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="2" x2="16" y2="6" stroke-width="2" stroke-linecap="round"/><line x1="8" y1="2" x2="8" y2="6" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="10" x2="21" y2="10" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="ti-text"><strong>20+ Years Experience</strong><span>Serving Tasmania since 2005</span></div>
+    </div>
+    <div class="ti">
+      <div class="ti-icon">
+        <svg width="15" height="15" fill="none" stroke="white" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+      </div>
+      <div class="ti-text"><strong>4.8&#9733; on Google</strong><span>33 verified customer reviews</span></div>
+    </div>
+    <div class="ti">
+      <div class="ti-icon">
+        <svg width="15" height="15" fill="none" stroke="white" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+      </div>
+      <div class="ti-text"><strong>Fully Insured</strong><span>Every move, big or small</span></div>
+    </div>
+    <div class="ti">
+      <div class="ti-icon">
+        <svg width="15" height="15" fill="none" stroke="white" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      </div>
+      <div class="ti-text"><strong>Family-Owned Business</strong><span>Personally run by Chris &amp; the team</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section services">
+  <div class="inner">
+    <div class="centered">
+      <span class="label">What We Do</span>
+      <h2 class="heading">Everything you need for a smooth move</h2>
+      <p class="sub">Whether you're shifting across Hobart, interstate, or across the world — we've got the trucks, the team, and the know-how.</p>
+    </div>
+    <div class="services-grid">
+      <div class="scard">
+        <img src="https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/13-7a271b31-455w.jpg" alt="Furniture transport truck Tasmania">
+        <div class="scard-body">
+          <div class="scard-icon">
+            <svg width="19" height="19" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+          </div>
+          <h3>Furniture Transport</h3>
+          <p>Local Hobart, interstate, or overseas. We handle your furniture with care using our own well-maintained truck fleet.</p>
+        </div>
+      </div>
+      <div class="scard">
+        <img src="https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/14-98e6941b-455w.jpg" alt="Professional furniture packing Hobart">
+        <div class="scard-body">
+          <div class="scard-icon">
+            <svg width="19" height="19" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <h3>Packing &amp; Unpacking</h3>
+          <p>We pack, label, wrap, dismantle — then reassemble at the other end. We even build custom crates for antiques and oversized pieces.</p>
+        </div>
+      </div>
+      <div class="scard">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=500&q=80" alt="Secure storage facility Tasmania">
+        <div class="scard-body">
+          <div class="scard-icon">
+            <svg width="19" height="19" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <h3>Secure Storage</h3>
+          <p>Short or long-term, our storage facility is security monitored 24/7. A safe home for your belongings between moves.</p>
+        </div>
+      </div>
+      <div class="scard">
+        <img src="https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/9-619ffc07-455w.jpg" alt="Interstate removalists Tasmania">
+        <div class="scard-body">
+          <div class="scard-icon">
+            <svg width="19" height="19" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3>Interstate &amp; Overseas</h3>
+          <p>Moving from Tassie to the mainland — or further? We coordinate the whole job, including vehicles, trailers, and international shipping.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+  <div class="inner">
+    <div class="about-grid">
+      <div class="about-imgs">
+        <img class="about-main" src="https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/6-a7860379-455w.jpg" alt="Chris Watkins Transport fleet Hobart">
+        <div class="about-badge">
+          <strong>20+</strong>
+          <span>Years Moving<br>Tasmania</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="label">About Us</span>
+        <h2 class="heading">We started in Hobart.<br>We still call it home.</h2>
+        <p>Chris Watkins Transport has been looking after Tasmanians since 2005. We're not a national franchise or a call centre. We're a family-run business — which means when you ring us, you're talking to the people who'll actually be doing your move.</p>
+        <p>We treat every job as if the stuff on that truck is our own. Whether it's a studio apartment, a full family home, or a commercial fit-out, we bring the same care and attention to every job. And because we're local, we know the roads, the ferry schedules, and the logistics of moving in and out of Tasmania better than anyone.</p>
+        <ul class="checklist">
+          <li>
+            <svg class="check" width="17" height="17" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Privately owned and family-run since 2005
+          </li>
+          <li>
+            <svg class="check" width="17" height="17" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Fully insured for residential and commercial removals
+          </li>
+          <li>
+            <svg class="check" width="17" height="17" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            A national network of trusted partners for interstate jobs
+          </li>
+          <li>
+            <svg class="check" width="17" height="17" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Custom crating for fragile, antique, or oversized items
+          </li>
+          <li>
+            <svg class="check" width="17" height="17" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Flexible, tailored service — not a one-size-fits-all template
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section process">
+  <div class="inner">
+    <div class="centered">
+      <span class="label">How It Works</span>
+      <h2 class="heading">Three steps to a stress-free move</h2>
+      <p class="sub">No surprises, no jargon — just a clear plan from start to finish.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Get a Free Quote</h3>
+        <p>Fill in the form or give us a call. We'll ask a few questions, then come back quickly with a clear, no-obligation price.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>We Plan Your Move</h3>
+        <p>Once you're happy to go ahead, we handle the logistics — truck sizing, timing, packing, ferry bookings. You don't have to think about any of it.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Sit Back and Relax</h3>
+        <p>On the day, our team takes care of everything. We load carefully, drive safely, and deliver your belongings in the same condition they left in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="inner">
+    <div class="centered">
+      <span class="label">What Our Customers Say</span>
+      <h2 class="heading">Don't take our word for it</h2>
+      <p class="sub">We're proud of our 4.8-star rating on Google. Here's what a few recent customers had to say.</p>
+    </div>
+    <div class="tgrid">
+      <div class="tcard">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"Chris and his team were excellent from start to finish. Our furniture was moved from Tassie to Victoria without a single issue. The reception staff were so friendly and helpful and the removalists were very considerate and careful with our things. All done on time and budget. Highly recommend 10/10."</p>
+        <div class="tauthor">
+          <div class="avatar">SA</div>
+          <div>
+            <div class="aname">Sonia Adkins</div>
+            <div class="ameta">Tassie to Victoria &middot; Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"Very professional service. Never had to stress about anything using Chris. They helped us with a big move from QLD to Tasmania which included cars, trailers and a buggy. Everything arrived without an issue and everyone was very easy to deal with."</p>
+        <div class="tauthor">
+          <div class="avatar">AC</div>
+          <div>
+            <div class="aname">Adam Craig</div>
+            <div class="ameta">QLD to Tasmania &middot; Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"They moved our furniture and cars without a single drama at a great price. Outstanding service from start to finish. My furniture item was wrapped, transported and delivered without any issues — I wouldn't hesitate to recommend Chris Watkins to anyone."</p>
+        <div class="tauthor">
+          <div class="avatar">G</div>
+          <div>
+            <div class="aname">Google Reviewer</div>
+            <div class="ameta">Verified &middot; Google Maps</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;">
+      <a href="https://www.google.com/maps/search/Chris+Watkins+Transport+Hobart" target="_blank" class="gbadge">
+        <svg width="15" height="15" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#EA4335" d="M5.266 9.265C6.192 6.412 8.854 4.361 12 4.361c1.666 0 3.167.577 4.333 1.529l3.379-3.379C17.696.958 15.025 0 12 0 7.276 0 3.198 2.698 1.24 6.65l4.026 2.615z"/><path fill="#34A853" d="M16.04 18.013C14.951 18.716 13.566 19.09 12 19.09c-3.133 0-5.781-2.032-6.723-4.883l-4.04 2.568C3.193 20.735 7.265 23.414 12 23.414c2.933 0 5.735-.911 7.834-2.414l-3.794-2.987z"/><path fill="#4A90E2" d="M19.834 20.999C22.029 19.567 23.633 17.251 24 14.227H12v-4.954h12c.001.52 0 1.031 0 1.545 0 3.513-1.292 6.736-3.364 9.18l3.198-2.987.001 3.988z"/><path fill="#FBBC05" d="M5.277 14.207C5.038 13.51 4.909 12.768 4.909 12c0-.777.143-1.517.39-2.21L1.24 7.175C.437 8.79 0 10.604 0 12.545c0 1.92.444 3.73 1.237 4.844l4.04-3.182z"/></svg>
+        <strong>4.8 out of 5</strong>&ensp;based on 33 Google reviews
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section class="section">
+  <div class="inner">
+    <div class="centered">
+      <span class="label">Where We Work</span>
+      <h2 class="heading">Based in Hobart. Ready to move anywhere.</h2>
+      <p class="sub">From a single suburb to an international shipment — if it needs moving, we can help get it there.</p>
+    </div>
+    <div class="areas-grid">
+      <ul class="areas-list">
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Hobart &amp; surrounds
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Launceston
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Devonport &amp; North-West
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Regional Tasmania
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Melbourne &amp; Victoria
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Sydney &amp; New South Wales
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Queensland &amp; beyond
+        </li>
+        <li>
+          <svg width="14" height="14" fill="none" stroke="#4A7038" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          International Shipping
+        </li>
+      </ul>
+      <div>
+        <img class="areas-img" src="https://lirp.cdn-website.com/cabfd230/dms3rep/multi/opt/10-8522cd96-455w.jpg" alt="Chris Watkins Transport truck in Tasmania">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA FORM -->
+<section id="quote" class="cta">
+  <div class="cta-inner">
+    <span class="label">Ready to Move?</span>
+    <h2 class="heading">Let's make your move easy</h2>
+    <p class="sub">Fill in the form below and we'll get back to you with a clear, no-obligation quote. The more detail you give us, the more accurate we can be.</p>
+    <div class="big-form">
+      <form action="/quote" method="post">
+        <div class="form-row">
+          <div class="fg">
+            <label for="b-name">Full Name</label>
+            <input type="text" id="b-name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="fg">
+            <label for="b-phone">Phone Number</label>
+            <input type="tel" id="b-phone" name="phone" placeholder="Best number to reach you" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="b-email">Email Address</label>
+            <input type="email" id="b-email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="fg">
+            <label for="b-type">Type of Move</label>
+            <select id="b-type" name="type" required>
+              <option value="" disabled selected>Select service type&hellip;</option>
+              <option>House / Unit Move</option>
+              <option>Office / Commercial Relocation</option>
+              <option>Single Items or Furniture Pieces</option>
+              <option>Interstate Move</option>
+              <option>Overseas / International Move</option>
+              <option>Storage</option>
+              <option>Other — I'll explain below</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="b-from">Moving From (Suburb or Town)</label>
+            <input type="text" id="b-from" name="from" placeholder="e.g. Sandy Bay, Hobart">
+          </div>
+          <div class="fg">
+            <label for="b-to">Moving To (Suburb, Town or State)</label>
+            <input type="text" id="b-to" name="to" placeholder="e.g. Moonah, or Melbourne VIC">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="b-date">Approximate Move Date</label>
+            <input type="date" id="b-date" name="date">
+          </div>
+          <div class="fg">
+            <label for="b-size">Property Size (if applicable)</label>
+            <select id="b-size" name="size">
+              <option value="" disabled selected>Select size&hellip;</option>
+              <option>Studio / Single Room</option>
+              <option>1 Bedroom</option>
+              <option>2 Bedrooms</option>
+              <option>3 Bedrooms</option>
+              <option>4+ Bedrooms</option>
+              <option>Office / Commercial</option>
+              <option>Not applicable</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Any special items? (tick all that apply)</label>
+          <div class="cbgrid">
+            <label class="cb"><input type="checkbox" name="special[]" value="piano"> Piano or upright piano</label>
+            <label class="cb"><input type="checkbox" name="special[]" value="antiques"> Antiques or fragile pieces</label>
+            <label class="cb"><input type="checkbox" name="special[]" value="outdoor"> Outdoor furniture or equipment</label>
+            <label class="cb"><input type="checkbox" name="special[]" value="vehicles"> Vehicles (car, trailer, buggy)</label>
+            <label class="cb"><input type="checkbox" name="special[]" value="packing"> I'd like help with packing</label>
+            <label class="cb"><input type="checkbox" name="special[]" value="storage"> I'll need storage</label>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="b-details">Anything else we should know?</label>
+          <textarea id="b-details" name="details" placeholder="Access restrictions, number of stairs, specific fragile items, timing requirements — anything that'll help us give you an accurate quote."></textarea>
+        </div>
+        <button type="submit" class="btn">Send My Quote Request &rarr;</button>
+        <p class="form-note" style="margin-top:14px;">We'll get back to you by phone or email — usually within a few hours on business days. No pressure, no spam.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <img src="https://lirp.cdn-website.com/cabfd230/import/base/dms3rep/multi/opt/1430453817659-339w.png" alt="Chris Watkins Furniture Transport">
+        </div>
+        <p class="foot-tag">Tasmania's trusted furniture transport specialists since 2005. Family-owned, fully insured, and genuinely local.</p>
+        <a href="tel:0363431466" class="foot-contact">
+          <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          (03) 6343 1466
+        </a>
+        <a href="mailto:admin@chriswatkins.com.au" class="foot-contact">
+          <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          admin@chriswatkins.com.au
+        </a>
+        <a href="https://maps.google.com/?q=405A+Hobart+Rd+Youngtown+TAS" target="_blank" class="foot-contact">
+          <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          405A Hobart Rd, Youngtown TAS 7249
+        </a>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services">Furniture Transport</a></li>
+          <li><a href="/services">Packing &amp; Unpacking</a></li>
+          <li><a href="/services">Secure Storage</a></li>
+          <li><a href="/services">Interstate Moves</a></li>
+          <li><a href="/services">Overseas Removals</a></li>
+          <li><a href="/services">Custom Crating</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/tasmania">Moving in Tasmania</a></li>
+          <li><a href="/tips">Moving Tips</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy-policy-update">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a href="tel:0363431466">(03) 6343 1466</a></li>
+          <li><a href="#quote">Online Quote Form</a></li>
+          <li><a href="mailto:admin@chriswatkins.com.au">Email Us</a></li>
+        </ul>
+        <p style="font-size:.72rem;color:var(--tan-mid);margin-top:18px;">Mon–Fri: 9am–5pm</p>
+        <a href="https://facebook.com/Chris-Watkins-Furniture-Transport-290114144494711" target="_blank" style="display:inline-flex;align-items:center;gap:7px;color:var(--tan-light);font-size:.8rem;text-decoration:none;margin-top:10px;">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          Facebook
+        </a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>&copy; 2026 Chris Watkins Furniture Transport. All rights reserved.</p>
+      <a href="/privacy-policy-update">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const toggle = document.getElementById('navToggle');
+const links  = document.getElementById('navLinks');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open');
+  links.classList.toggle('open');
+});
+links.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    toggle.classList.remove('open');
+    links.classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
